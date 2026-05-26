@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="42E303CF-FC36-2A82-7C63-2E22AAFB6269" containerWithKeyObject="B4F0FCC8-7B28-A57B-D100-69E7ABAB3566" localFKIndex="05342248-EBE8-F59E-FB90-DB08417027BE" name="FATO_MONITORAMENTO_SATELITE_DIM_ORBITA_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:22 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<referredTableLongName>DIM_ORBITA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>70428B58-BEF1-8A48-217B-A6E618BFD00F</referredTableID>
+<keyObject>B1F9262D-5F6F-BE3B-8498-EFEDEC980FD1</keyObject>
+<referredKeyID>B1F9262D-5F6F-BE3B-8498-EFEDEC980FD1</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>SK_ORBITA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

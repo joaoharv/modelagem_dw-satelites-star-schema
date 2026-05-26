@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="742A18E2-1BC2-3958-D677-295FD1E2195E" name="DIM_MISSAO">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:35:36 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_6</ordsAlias>
+<typeID>2</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_MISSAO" id="7376D1F7-08CB-6C37-8654-EE02D24DCEA0">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:35:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária da dimensão missão. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_FINALIDADE_PRINCIPAL" id="02193F2C-038C-11A1-71BB-77FB08EAB13A">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:36:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[Finalidade principal do satélite (campo 'Purpose'): Communications, Earth Observation, etc.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_FINALIDADE_DETALHADA" id="193A5B64-E010-74F4-2D84-6518F2913A37">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:36:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[Finalidade detalhada (campo 'Detailed Purpose'): ex: Infrared Imaging, AIS, etc.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255</dataTypeSize>
+<ownDataTypeParameters>255,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4329CFAA-3EC6-40D9-EEC3-3F4CCFA1885B" name="DIM_MISSAO_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:36:43 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7376D1F7-08CB-6C37-8654-EE02D24DCEA0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

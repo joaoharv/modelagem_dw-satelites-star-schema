@@ -1,0 +1,128 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F6858E02-D271-1288-D8E6-F46165B60D72" name="DIM_SATELITE">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:25:43 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_3</ordsAlias>
+<typeID>2</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_SATELITE" id="3ED44B5A-AFEF-DC6C-327B-97C5FFAB3E1D">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária da dimensão satélite. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_OFICIAL_SATELITE" id="22054062-EFDC-C398-996A-F08CC37F8F27">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome oficial atual do satélite. Chave de negócio de ligação com a tabela de monitoramento.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_ALTERNATIVO_SATELITE" id="54B7AB9D-9E41-3D06-263E-D2C0B30B019A">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nomes alternativos históricos do satélite (campo 'Name of Satellite, Alternate Names').]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300</dataTypeSize>
+<ownDataTypeParameters>300,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CD_COSPAR" id="3ACA0A2D-76FF-0012-C248-408A22ED4818">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Código COSPAR (ex: 2019-089H). Chave natural de negócio — não usada como PK.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CD_NORAD" id="155F0498-4075-27A9-AC82-BC2C38E73474">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Número NORAD (ex: 44859). Chave natural de negócio — não usada como PK.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DT_LANCAMENTO" id="8D4224DB-776A-8ED4-024C-D55BD15258A3">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Data de lançamento do satélite. Permite análises de antiguidade e ciclo de vida.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QT_MASSA_LANCAMENTO_KG" id="821423AC-1FCD-B411-673D-033E9A5CBF88">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Massa de lançamento em kg. Útil para segmentar satélites por porte.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QT_VIDA_UTIL_ESPERADA_ANOS" id="7D4FB02B-40C7-5517-D477-8A79F6A745AE">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Vida útil esperada em anos. Permite cruzar performance operacional x tempo de vida planejado.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>1</dataTypeScale>
+<ownDataTypeParameters>,5,1</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="53C063A5-EF6D-5748-BE35-14918D9E4F13" name="DIM_SATELITE_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:24 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3ED44B5A-AFEF-DC6C-327B-97C5FFAB3E1D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8D44878E-0978-82F1-5DE0-81DCE8913F43" name="DIM_LANCAMENTO">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:38:32 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_8</ordsAlias>
+<typeID>2</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_LANCAMENTO" id="EF6AAD44-3F1D-12BC-79D9-35779706F6A1">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:40:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária da dimensão lançamento. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_BASE_LANCAMENTO" id="3866934F-F1D5-B185-7D0B-BC1C4C7A3F43">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:40:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome do local de lançamento (campo 'Launch Site'). Ex: Cape Canaveral, Baikonur.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_VEICULO_LANCADOR" id="4B73E46E-D549-B908-BBEC-783AAA0233E1">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:40:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Veículo lançador utilizado (campo 'Launch Vehicle'). Ex: Falcon 9, Ariane 5, PSLV.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_PAIS_LANCAMENTO" id="7C799995-F4C8-21F8-1BD4-8CB3B4E326B2">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:40:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[País de origem do veículo lançador (derivado do Launch Site). Suporta análise geopolítica.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9A73E2DA-C3EA-04CC-C8C7-C4B4DED42FB6" name="DIM_LANCAMENTO_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:40:00 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF6AAD44-3F1D-12BC-79D9-35779706F6A1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

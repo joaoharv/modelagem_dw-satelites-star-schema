@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="B6703865-8DAE-FA8B-F0F4-5903054BA3D1">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:08:44 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

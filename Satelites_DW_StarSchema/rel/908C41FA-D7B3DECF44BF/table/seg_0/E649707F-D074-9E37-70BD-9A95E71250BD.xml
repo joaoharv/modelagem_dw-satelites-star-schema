@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E649707F-D074-9E37-70BD-9A95E71250BD" name="DIM_FABRICANTE">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:37:07 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_7</ordsAlias>
+<typeID>2</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_FABRICANTE" id="9FA60909-9A1E-CCC5-CEC5-459C4C178216">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:38:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária da dimensão fabricante. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_FABRICANTE" id="71C86926-D2F3-E522-CF1D-252F01B04C24">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:38:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome do fabricante/contratado do satélite (campo 'Contractor').]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_PAIS_FABRICANTE" id="DD1DD121-35F2-9473-40E9-9E84D3EFEF99">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:38:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[País de origem do fabricante (campo 'Country of Contractor'). Suporta análise industrial.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AB31072F-293A-C352-E9A3-AB6DE8649617" name="DIM_FABRICANTE_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:38:11 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9FA60909-9A1E-CCC5-CEC5-459C4C178216"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

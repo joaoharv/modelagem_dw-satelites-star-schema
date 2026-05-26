@@ -1,0 +1,249 @@
+a. VOLUME TOTAL DE DADOS TRANSMITIDOS POR SATÉLITE
+   Métrica: Soma de QTDE_DADOS_TRANSMITIDOS_GB | Dimensão: Satélite
+================================================================================
+ 
+  TOP 10 — Satélites com maior volume de dados transmitidos:
+ 
+  #    Satélite                         Total (GB)
+  ---- ------------------------------ ------------
+  1    Anik F1R                          20,547.97
+  2    AAt-4                             20,358.11
+  3    Astra 1KR                         19,910.44
+  4    AprizeSat 1                       18,741.45
+  5    Anik F3                           18,627.75
+  6    Athena-Fidus                      17,941.39
+  7    Aalto-1                           17,808.90
+  8    Amsat-Oscar 7                     17,506.34
+  9    ARCE 1A                           17,229.20
+  10   Aeneas                            17,186.90
+ 
+  INTERPRETAÇÃO:
+  Os líderes em volume são satélites GEO de grande porte, como Anik F1R
+  (Telesat/Canadá) e Astra 1KR (SES/Luxemburgo). Eles não fazem
+  necessariamente mais transmissões — cada ciclo deles move uma
+  quantidade maior de dados.
+ 
+================================================================================
+b. PAÍSES COM MAIOR QUANTIDADE DE USUÁRIOS ATENDIDOS EM ÓRBITA
+   Métrica: Soma de QTDE_USUARIOS_ATENDIDOS | Dimensão: País do operador
+================================================================================
+ 
+  TOP 10 — Países por total de usuários atendidos:
+ 
+  #    País                                  Usuários
+  ---- ------------------------------ ---------------
+  1    USA                                 61,905,402
+  2    Multinational                       28,441,913
+  3    China                               20,022,242
+  4    Spain                               16,878,132
+  5    Canada                              15,002,943
+  6    Luxembourg                          13,941,363
+  7    Algeria                             13,628,863
+  8    Israel                              11,574,871
+  9    Japan                                9,978,047
+  10   Norway                               8,525,192
+ 
+  INTERPRETAÇÃO:
+  Os EUA dominam com mais do dobro do segundo colocado, reflexo da
+  maturidade e tamanho da frota americana. A Espanha em 4º lugar é
+  o achado mais interessante: o Hispasat/Hispamar atende uma base
+  enorme de usuários na América Latina. A Argélia em 7º provavelmente
+  reflete o alcance do Alcomsat-1 sobre o continente africano.
+  A categoria Multinacional representa consórcios como Intelsat/SES
+  que não pertencem a um único país.
+ 
+  INSIGHT DE NEGÓCIO:
+  Países com alta base de usuários e baixa eficiência energética são
+  candidatos naturais a programas de renovação de frota.
+ 
+================================================================================
+c. RELAÇÃO ENTRE TIPO DE ÓRBITA E CONSUMO MÉDIO DE ENERGIA
+   Métrica: Média de QTDE_CONSUMO_ENERGIA_KWH | Dimensão: Classe de órbita
+================================================================================
+ 
+  Consumo médio de energia por classe de órbita:
+ 
+  Órbita                Consumo Médio (kWh)
+  -------------------- --------------------
+  GEO                                410.20
+  Elliptical                         409.52
+  LEO                                395.06
+ 
+  INTERPRETAÇÃO:
+  A diferença entre GEO (410,2 kWh) e LEO (395,1 kWh) é de apenas ~4%,
+  menor do que se esperaria. Uma hipótese é que os satélites LEO nessa
+  amostra são de médio/grande porte — não há CubeSats de baixíssimo
+  consumo que puxariam a média para baixo. A órbita Elíptica ficou
+  praticamente empatada com GEO (409,5 kWh).
+ 
+  LIMITAÇÃO:
+  Com apenas três categorias de órbita e uma diferença tão pequena,
+  não é possível afirmar que existe uma relação clara entre órbita e
+  consumo energético nessa amostra. O tipo e porte da missão parece
+  ter mais influência do que a altitude orbital.
+ 
+================================================================================
+d. OPERADORES COM MAIOR QUANTIDADE DE ALERTAS OPERACIONAIS
+   Métrica: Soma de QTDE_ALERTAS | Dimensão: Operador
+================================================================================
+ 
+  TOP 10 — Operadores por total de alertas:
+ 
+  #    Operador                                       Alertas
+  ---- --------------------------------------------- --------
+  1    SES S.A.                                           417
+  2    Arab Satellite Communications Org. (ASCO)          224
+  3    Hispamar (subsidiary of Hispasat - Spain)          222
+  4    APT Satellite Holdings Ltd.                        194
+  5    Asia Broadcast Satellite Ltd.                      187
+  6    Algerian Space Agency (ASAL)                       144
+  7    Telesat Canada Ltd. (BCE, Inc.)                    124
+  8    Aprize Satellite, Argentina                        118
+  9    Aerospace Corporation                              102
+  10   Space-Communication Ltd.                           100
+ 
+  INTERPRETAÇÃO:
+  A SES S.A. lidera com 417 alertas, mas é também um dos maiores
+  operadores do mundo — a comparação direta pelo total absoluto
+  favorece quem tem mais satélites monitorados. O ASCO (Arab Satellite
+  Communications Org.) e o Hispamar aparecem na sequência, ambos com
+  forte presença em regiões emergentes onde a operação pode enfrentar
+  mais variabilidade ambiental e de demanda.
+ 
+  INSIGHT DE NEGÓCIO:
+  A métrica mais justa para avaliar saúde operacional é alertas por
+  hora de operação, não o total absoluto. O ranking absoluto reflete
+  escala, não necessariamente problemas.
+ 
+================================================================================
+e. MÉDIA DE TRANSMISSÕES POR FINALIDADE DO SATÉLITE
+   Métrica: Média de QTDE_TRANSMISSOES | Dimensão: Propósito/Missão
+================================================================================
+ 
+  TOP 8 — Finalidades por média de transmissões por evento:
+ 
+  #    Finalidade                                    Média Transm.
+  ---- --------------------------------------------- -------------
+  1    Space Science                                        30,159
+  2    Communications/Maritime Tracking                     29,618
+  3    Space Science/Technology Demonstration               27,851
+  4    Communications/Technology Development                25,770
+  5    Communications                                       25,459
+  6    Technology Development                               24,744
+  7    Unknown                                              23,778
+  8    Earth Observation                                    23,375
+ 
+  INTERPRETAÇÃO:
+  Space Science no topo (30.159 transmissões/evento em média) é um
+  achado contra-intuitivo: missões científicas tendem a transmitir
+  dados continuamente para terra, especialmente em coleta de telemetria
+  de experimentos. Communications/Maritime Tracking (29.618) vem logo
+  atrás — rastreamento marítimo exige atualizações frequentes de posição.
+  Comunicação pura (25.459) fica em 5º, abaixo do esperado.
+ 
+  INSIGHT DE NEGÓCIO:
+  Missões científicas exigem infraestrutura de ground station prioritária
+  para suportar o volume de transmissões por ciclo.
+ 
+================================================================================
+f. SATÉLITES COM MAIOR EFICIÊNCIA OPERACIONAL (GB / kWh)
+   Métrica: GB transmitidos / kWh consumidos | Dimensão: Satélite
+================================================================================
+ 
+  TOP 10 — Satélites por eficiência média (GB por kWh):
+ 
+  #    Satélite                           GB/kWh
+  ---- ------------------------------ ----------
+  1    Amazonas-Nexus                      57.69
+  2    Amazonia-1                          54.86
+  3    Athena-Fidus                        51.63
+  4    ARCE 1C                             39.00
+  5    Anik G1                             38.92
+  6    Astra 1G                            38.74
+  7    Aerocube 11A                        37.19
+  8    AAt-4                               36.59
+  9    Angosat-2                           34.06
+  10   ABS-3A                              33.87
+ 
+  INTERPRETAÇÃO:
+  Amazonas-Nexus (57,7 GB/kWh) e Amazonia-1 (54,9 GB/kWh) no topo —
+  dois satélites brasileiros — é um resultado notável. O Amazonia-1
+  é o satélite de observação da Terra do INPE, lançado em 2021, com
+  tecnologia recente e missão bem definida. O Athena-Fidus (51,6),
+  franco-italiano de uso governamental, confirma que satélites modernos
+  e com missão focada tendem a operar com maior eficiência energética.
+  A eficiência média geral da frota foi de 13,89 GB/kWh — os líderes
+  operam com quase 4x a média geral.
+ 
+  INSIGHT DE NEGÓCIO:
+  Esses satélites podem servir como benchmark tecnológico ao avaliar
+  renovação ou aquisição de nova frota.
+ 
+================================================================================
+g. EVOLUÇÃO DAS HORAS DE OPERAÇÃO AO LONGO DOS MESES DE 2026
+   Métrica: Soma de QTDE_HORAS_OPERACAO | Dimensão: Mês
+================================================================================
+ 
+  Horas de operação mensais (jan–mai/2026):
+ 
+  Mês                Horas de Operação   Var. vs mês ant.
+  --------------- -------------------- ------------------
+  2026-01                       1612.4                  —
+  2026-02                       1318.5             -18.2%
+  2026-03                       1423.5              +8.0%
+  2026-04                       1574.5             +10.6%
+  2026-05                       1152.6             -26.8%
+ 
+  INTERPRETAÇÃO:
+  Janeiro foi o mês mais intenso (1.612h), seguido de uma queda em
+  fevereiro — em parte explicada pelo mês ter menos dias. Março e abril
+  mostram recuperação consistente. Maio está claramente incompleto na
+  base (a coleta vai até início do mês), por isso não deve ser comparado
+  diretamente com os demais. No geral, o padrão é de estabilidade entre
+  1.300 e 1.600 horas mensais, sem picos anômalos.
+ 
+  INSIGHT DE NEGÓCIO:
+  Com uma série histórica maior, esse acompanhamento seria a base para
+  planejamento de manutenção preventiva e alocação de janelas operacionais.
+ 
+================================================================================
+h. CORRELAÇÃO ENTRE IDADE / VIDA ÚTIL ESPERADA E ALERTAS OPERACIONAIS
+   Métrica: Alertas por hora de operação | Dimensão: Faixa etária / Vida útil
+================================================================================
+ 
+  Alertas por hora de operação — por faixa de idade do satélite:
+ 
+  Faixa de Idade        Alertas    Horas Op.   Alertas/Hora
+  ------------------ ---------- ------------ --------------
+  2-5 anos                  342        683.4          0.500
+  5-10 anos               1,663      2,777.5          0.599
+  10-20 anos              1,487      2,402.9          0.619
+  20+ anos                  522      1,088.6          0.480
+ 
+  Alertas por hora de operação — por vida útil esperada:
+ 
+  Vida Útil Esperada      Alertas    Horas Op.   Alertas/Hora
+  -------------------- ---------- ------------ --------------
+  0-3 anos                    282        470.9          0.599
+  3-7 anos                    260        459.0          0.566
+  7-12 anos                   138        282.4          0.489
+  12-20 anos                1,784      3,024.3          0.590
+ 
+  INTERPRETAÇÃO:
+  Há um indício de que o envelhecimento aumenta a taxa de alertas:
+  satélites entre 10 e 20 anos apresentam a maior taxa (0,619/h),
+  enquanto os mais novos (2-5 anos) ficam em 0,500/h. Curioso é que
+  os satélites com mais de 20 anos têm taxa menor (0,480/h) — provável
+  viés de sobrevivência: os que chegaram até aqui são os mais robustos.
+  Na análise por vida útil esperada, satélites projetados para 7-12 anos
+  têm a menor taxa (0,489/h), sugerindo que um design mais conservador
+  pode produzir operações mais estáveis.
+ 
+  IMPORTANTE — LIMITAÇÃO:
+  Não é possível afirmar causalidade com esses dados. A correlação
+  observada é um indício que merece investigação mais aprofundada,
+  com controle por tipo de missão, fabricante e condições orbitais.
+ 
+  INSIGHT DE NEGÓCIO:
+  Satélites entre 10 e 20 anos com taxa de alertas crescente são
+  candidatos prioritários a planos de substituição de frota.

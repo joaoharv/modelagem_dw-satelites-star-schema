@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="70428B58-BEF1-8A48-217B-A6E618BFD00F" name="DIM_ORBITA">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:31:49 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_5</ordsAlias>
+<typeID>2</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_ORBITA" id="8C41D687-3B56-59F2-CE74-49E0408E6D8B">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:31:59 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária da dimensão órbita. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_CLASSE_ORBITA" id="0F65540E-DC08-0A08-7172-2EBFC2301BFA">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:33:49 UTC</createdTime>
+<commentInRDBMS><![CDATA[Classe da órbita: LEO, MEO, GEO, HEO, etc. Principal agrupador analítico orbital.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DS_TIPO_ORBITA" id="3894C475-271C-FC3D-9DD1-EA234B2F76B0">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:33:49 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tipo de órbita: Sun-Synchronous, Polar, Equatorial, etc. Detalha o perfil orbital.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QT_PERIGEU_KM" id="4FD314AE-39B5-F7AC-15DC-9296A5FC4A0A">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:33:49 UTC</createdTime>
+<commentInRDBMS><![CDATA[Altitude no ponto mais baixo da órbita (km). Suporta análise de cobertura orbital.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QT_APOGEU_KM" id="F719B12F-285A-28E8-0B52-2929B901D5A1">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:34:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[Altitude no ponto mais alto da órbita (km). Suporta análise de cobertura orbital.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QT_INCLINACAO_GRAUS" id="4B3834ED-1887-4BE9-6638-4D10F3E8DE6D">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:34:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[Inclinação orbital em graus. Indica a área geográfica coberta pelo satélite.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,7,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QT_PERIODO_ORBITAL_MIN" id="1DB0DDB7-A540-8F44-E90F-04873961309F">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:34:59 UTC</createdTime>
+<commentInRDBMS><![CDATA[Período orbital em minutos. Indica quantas vezes o satélite orbita a Terra por dia.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>4</dataTypeScale>
+<ownDataTypeParameters>,10,4</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B1F9262D-5F6F-BE3B-8498-EFEDEC980FD1" name="DIM_ORBITA_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:33:49 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8C41D687-3B56-59F2-CE74-49E0408E6D8B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

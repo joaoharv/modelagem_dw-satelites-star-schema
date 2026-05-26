@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F00204EA-3C98-31BA-BCEC-E551B7A012C7" containerWithKeyObject="B4F0FCC8-7B28-A57B-D100-69E7ABAB3566" localFKIndex="1027D4F6-BCA8-2563-881D-5560FBE41D87" name="FATO_MONITORAMENTO_SATELITE_DIM_MISSAO_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:29 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<referredTableLongName>DIM_MISSAO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>742A18E2-1BC2-3958-D677-295FD1E2195E</referredTableID>
+<keyObject>4329CFAA-3EC6-40D9-EEC3-3F4CCFA1885B</keyObject>
+<referredKeyID>4329CFAA-3EC6-40D9-EEC3-3F4CCFA1885B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>SK_MISSAO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

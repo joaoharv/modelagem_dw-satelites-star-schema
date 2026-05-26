@@ -1,0 +1,294 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B4F0FCC8-7B28-A57B-D100-69E7ABAB3566" name="FATO_MONITORAMENTO_SATELITE">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_3</ordsAlias>
+<typeID>1</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_FATO_MONITORAMENTO" id="92060AE3-3C39-BF5A-4AFF-045353A5A380">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária sintética da tabela fato. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SK_TEMPO" id="5DE270A7-11B8-8686-54B4-09AD81DD8D65">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:45:48 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="03130711-A001-5C30-6586-9C33102813F0" referredColumn="A8950089-0E67-32A6-6A5E-26CEEB3E2C5A"/>
+</associations>
+</Column>
+<Column name="SK_SATELITE" id="F5C2A716-F258-F589-68F2-4897E5AC3D3B">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:46:34 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DC932058-4F32-5DE6-7B4F-B743707EEF17" referredColumn="3ED44B5A-AFEF-DC6C-327B-97C5FFAB3E1D"/>
+</associations>
+</Column>
+<Column name="SK_OPERADOR" id="1C4EF74E-DC7A-9423-5CB2-48F32B65FFC1">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:04 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FBE15CF3-F6BA-6DD6-A751-1F761F95B6FC" referredColumn="09353DBE-7C40-6A15-85DE-8C2B4FC29F4D"/>
+</associations>
+</Column>
+<Column name="SK_ORBITA" id="62565214-987E-42B4-ED3A-15C4030F32E2">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:22 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="42E303CF-FC36-2A82-7C63-2E22AAFB6269" referredColumn="8C41D687-3B56-59F2-CE74-49E0408E6D8B"/>
+</associations>
+</Column>
+<Column name="SK_MISSAO" id="F41978BF-F698-A312-229D-CC74BF379AF7">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:29 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F00204EA-3C98-31BA-BCEC-E551B7A012C7" referredColumn="7376D1F7-08CB-6C37-8654-EE02D24DCEA0"/>
+</associations>
+</Column>
+<Column name="SK_LANCAMENTO" id="A89C701E-9AFE-0836-2DA9-649939810FEC">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:36 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9A7B7AFE-F2C0-28BE-4206-DF732E5AC172" referredColumn="EF6AAD44-3F1D-12BC-79D9-35779706F6A1"/>
+</associations>
+</Column>
+<Column name="SK_FABRICANTE" id="C1B7527F-CCAE-B9C8-DDE9-37C4C524F5BE">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:42 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="34042056-EFF0-DADC-DD5F-FE6D83130199" referredColumn="9FA60909-9A1E-CCC5-CEC5-459C4C178216"/>
+</associations>
+</Column>
+<Column name="QTDE_DADOS_TRANSMITIDOS_GB" id="4D47D30A-F39B-6FFE-8AA3-57434F79A898">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Métrica: volume de dados transmitidos no evento (GB). Regra: SUM, AVG.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,18,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QTDE_CONSUMO_ENERGIA_KWH" id="023F141D-B48D-3D70-889D-2B2CC176052A">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Métrica: consumo de energia no evento (KWh). Regra: SUM, AVG.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,18,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QTDE_TRANSMISSOES" id="CC8F1A1E-00E4-72C8-A25F-4FF612DBB0CB">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Métrica: número de transmissões realizadas no evento. Regra: SUM.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<ownDataTypeParameters>,18,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QTDE_ALERTAS" id="236DDB68-763E-98E8-4D98-E5E43289BE29">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Métrica: número de alertas operacionais gerados no evento. Regra: SUM.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<ownDataTypeParameters>,18,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QTDE_HORAS_OPERACAO" id="9C879C0A-A4F4-09FE-1468-DF8121C34343">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Métrica: horas de operação no evento. Regra: SUM, AVG.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,18,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="QTDE_USUARIOS_ATENDIDOS" id="5DDB1FBE-1644-1A39-7327-9AEE3CCAB852">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Métrica: usuários atendidos no evento. Regra: SUM, AVG, MAX.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>18</dataTypePrecision>
+<ownDataTypeParameters>,18,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CE3E6FA7-8B0C-5BB0-9A65-26D2BA285E36" name="FATO_MONITORAMENTO_SATELITEv1_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:20:07 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="92060AE3-3C39-BF5A-4AFF-045353A5A380"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A5AACBF8-ED86-8FB7-3818-253FCBF1998C" name="FATO_MONITORAMENTO_SATELITEv1_DIM_TEMPO_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:45:48 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5DE270A7-11B8-8686-54B4-09AD81DD8D65"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1E533AE1-F988-9C1C-A4E7-2B294A7C0FE4" name="FATO_MONITORAMENTO_SATELITEv1_DIM_SATELITE_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:46:34 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F5C2A716-F258-F589-68F2-4897E5AC3D3B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DB79D9A6-13EB-B7B2-F046-3DB5AABDDFAD" name="FATO_MONITORAMENTO_SATELITE_DIM_OPERADOR_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:04 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1C4EF74E-DC7A-9423-5CB2-48F32B65FFC1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="05342248-EBE8-F59E-FB90-DB08417027BE" name="FATO_MONITORAMENTO_SATELITE_DIM_ORBITA_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:22 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="62565214-987E-42B4-ED3A-15C4030F32E2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1027D4F6-BCA8-2563-881D-5560FBE41D87" name="FATO_MONITORAMENTO_SATELITE_DIM_MISSAO_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:29 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F41978BF-F698-A312-229D-CC74BF379AF7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5CED5433-B5DF-438F-270B-C6D5831DF188" name="FATO_MONITORAMENTO_SATELITE_DIM_LANCAMENTO_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:36 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A89C701E-9AFE-0836-2DA9-649939810FEC"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B5ADEE82-47F6-E505-BB45-2C0890333DF1" name="FATO_MONITORAMENTO_SATELITE_DIM_FABRICANTE_FK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:47:42 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C1B7527F-CCAE-B9C8-DDE9-37C4C524F5BE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

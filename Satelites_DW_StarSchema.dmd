@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Satelites_DW_StarSchema" id="D7D671A3-A738-D608-ABC8-E1E5ABAF8669" version="3.5">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:08:43 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>D7D671A3-A738-D608-ABC8-E1E5ABAF8669</designId>
+</OSDM_Design>

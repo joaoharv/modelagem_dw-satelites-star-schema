@@ -1,0 +1,89 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6AD20103-B80D-176B-0449-FAF7004FD7D9" name="DIM_OPERADOR">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:28:58 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<ordsAlias>table_4</ordsAlias>
+<typeID>2</typeID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SK_OPERADOR" id="09353DBE-7C40-6A15-85DE-8C2B4FC29F4D">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:29:23 UTC</createdTime>
+<commentInRDBMS><![CDATA[Surrogate Key – chave primária da dimensão operador. Gerada por sequence Oracle.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_OPERADOR" id="D6A1F2AE-7F3A-B9EB-57C7-D37C216743E6">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:31:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[Nome do operador/proprietário do satélite (campo 'Operator/Owner').]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>200</dataTypeSize>
+<ownDataTypeParameters>200,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_PAIS_OPERADOR" id="6F67803E-4CAA-F631-485F-7ED30A4EFCAB">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:31:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[País do operador (campo 'Country of Operator/Owner'). Suporta análise geopolítica.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NM_PAIS_REGISTRO_ONU" id="2155FD60-E4F5-34F8-C6C0-0C4F503BDC2D">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:31:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[País/organização de registro na ONU (campo 'Country/Org of UN Registry').]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TP_USUARIO" id="F61DC533-DE34-5FE3-6052-856CCE83CD27">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:31:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[Tipo de usuário: Commercial, Military, Government, Civil. Permite segmentação por setor.]]></commentInRDBMS>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6B366597-2B34-C1CB-C996-D230FC3EB6A0" name="DIM_OPERADOR_PK">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:29:23 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="09353DBE-7C40-6A15-85DE-8C2B4FC29F4D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

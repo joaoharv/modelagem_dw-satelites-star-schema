@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="C37846F9-9198-F561-F531-0A909AA83BEA" mainViewID="99787797-295E-623B-8776-BE3518981D44">
+<createdBy>joaoh</createdBy>
+<createdTime>2026-05-26 12:08:44 UTC</createdTime>
+<ownerDesignName>Satelites_DW_StarSchema</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>
